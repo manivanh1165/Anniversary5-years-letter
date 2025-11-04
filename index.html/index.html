@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy 5th Anniversary 💕</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#fff7f6;display:flex;justify-content:center;align-items:center;height:100vh;}
+.card{background:#fff;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,0.1);padding:24px;max-width:600px;width:90%;text-align:center;}
+h1{color:#ff6b88;margin-bottom:10px;}
+p{color:#222;margin:12px 0;line-height:1.5;opacity:0;transition:opacity 0.5s;}
+button{background:#ff6b88;color:#fff;border:none;padding:10px 18px;border-radius:999px;font-size:16px;cursor:pointer;margin-top:15px;}
+button:active{transform:translateY(1px);}
+.visible{opacity:1;}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>💖 My Babew 💖</h1>
+<p>Happy anniversary to us 💕</p>
+<p>Even though we’re miles apart right now, my heart still feels close to you every single day.</p>
+<p>Sometimes it’s hard not being able to see you, hug you, or laugh with you in person — but I know that what we have is real and strong enough to handle the distance.</p>
+<p>Every message, every call, every memory we share means the world to me.</p>
+<p>You make me feel loved, safe, and special, even from far away.</p>
+<p>Thank you for always understanding me and for staying by my side no matter how far we are. 🥹</p>
+<p>I can’t wait for the day we can finally be together again to do all the little things we miss right now.</p>
+<p>Until then, please remember that I’m always thinking of you, loving you, and cheering you on from here. 💌</p>
+<p>With all my heart,<br>Your Muimui 💕</p>
+<button id="openBtn">Open Message</button>
+</div>
+<script>
+const btn=document.getElementById('openBtn');
+const ps=document.querySelectorAll('p');
+btn.addEventListener('click',()=>{
+ps.forEach((p,i)=>setTimeout(()=>p.classList.add('visible'),i
